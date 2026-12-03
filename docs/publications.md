@@ -1,6 +1,6 @@
 # Publications
 
-My journal articles and conference papers are listed below. I list each distinct work once, with links to the published paper or a preprint where available. For citation details and updates, see my [Google Scholar profile](https://scholar.google.ca/citations?user=w9_rwx0AAAAJ&hl=en&oi=ao).
+My journal articles and conference papers are listed below. For citation details and updates, see my [Google Scholar profile](https://scholar.google.ca/citations?user=w9_rwx0AAAAJ&hl=en&oi=ao).
 
 ## Journal articles
 

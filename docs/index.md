@@ -33,6 +33,6 @@
   </div>
 </div>
 
-<div class="contact-band"><div><span class="section-number">LET'S CONNECT</span><h2>Interested in collaborating?</h2><p>I welcome conversations about feedback control and robotic navigation.</p></div><a class="button button-primary" href="mailto:mayurssawant1@gmail.com">Email me ↗</a></div>
+<div class="contact-band"><div><span class="section-number">LET'S CONNECT</span><h2>Interested in collaborating?</h2></div><a class="button button-primary" href="mailto:mayurssawant1@gmail.com">Email me ↗</a></div>
 
 <p class="profile-links"><a href="https://scholar.google.ca/citations?user=w9_rwx0AAAAJ&amp;hl=en&amp;oi=ao">Google Scholar ↗</a><a href="https://orcid.org/0000-0003-2932-7771">ORCID ↗</a><a href="publications/">Publications ↗</a><a href="files/Mayur_Sawant_CV.pdf">CV (PDF) ↗</a><a href="files/Mayur_Sawant_PhD_Thesis.pdf">PhD thesis (PDF) ↗</a></p>
